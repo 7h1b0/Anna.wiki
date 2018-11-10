@@ -1,5 +1,5 @@
 Create the following text file and copy it to:
-`/etc/systemd/system/anna@.service`
+`/etc/systemd/system/anna.service`
 
 ```bash
 [Unit]
@@ -31,8 +31,11 @@ Now that the unit file is created and is in the correct location on your system,
 
 ```
 $ systemctl daemon-reload
-$ systemctl enable anna@1
-$ systemctl start anna@1
+$ systemctl enable anna
+$ systemctl start anna
 ```
+
+## Logging
+`journalctl -u anna -f`
 
 Source: [Running Node.js on Linux with systemd](https://blog.codeship.com/running-node-js-linux-systemd/)
