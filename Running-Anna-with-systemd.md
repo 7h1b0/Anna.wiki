@@ -15,8 +15,8 @@ Environment=NODE_ENV=production
 Environment=HUE_TOKEN=TOKEN
 Environment=HUE_IP=IP
 Environment=PORT=8181
-Environment=DATABASE_HOST=127.0.0.1
-Environment=DATABASE_USER=USER
+Environment=DATABASE_HOST=localhost
+Environment=DATABASE_USER=anna
 Environment=DATABASE_PASSWORD=PASSOWRD
 Environment=DATABASE_NAME=anna
 WorkingDirectory=/home/pi/
