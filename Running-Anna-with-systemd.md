@@ -40,4 +40,7 @@ $ systemctl start anna
 ## Logging
 `journalctl -u anna -f`
 
+`journalctl -u anna`
+
+
 Source: [Running Node.js on Linux with systemd](https://blog.codeship.com/running-node-js-linux-systemd/)
