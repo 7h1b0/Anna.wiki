@@ -20,7 +20,7 @@ Environment=DATABASE_USER=USER
 Environment=DATABASE_PASSWORD=PASSOWRD
 Environment=DATABASE_NAME=anna
 WorkingDirectory=/home/pi/
-ExecStart=anna
+ExecStart=/home/pi/anna
 Restart=always
 RestartSec=2000ms
 StartLimitInterval=0
